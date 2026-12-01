@@ -544,3 +544,6 @@
 2026-11-30 17:00 UTC — daily ping
   > deploy on friday — i dare you
 
+2026-12-01 17:00 UTC — daily ping
+  > TODO: fix later
+
