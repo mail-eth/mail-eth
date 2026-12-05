@@ -556,3 +556,6 @@
 2026-12-04 17:00 UTC — daily ping
   > 100% test coverage achieved (in my dreams)
 
+2026-12-05 17:00 UTC — daily ping
+  > git push --force-with-lease yourself
+
